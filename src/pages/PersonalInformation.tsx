@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowLeft, ChevronDown, Check } from 'lucide-react';
+import { ChevronDown, Check } from 'lucide-react';
 
 const PersonalInformation = () => {
   const navigate = useNavigate();
   const [formData, setFormData] = useState({
-    fullName: 'Sahil Kapoor',
+    fullName: '',
     email: '',
-    dateOfBirth: '18/12/2000',
+    dateOfBirth: '',
     education: '',
     companyName: '',
     designation: '',
